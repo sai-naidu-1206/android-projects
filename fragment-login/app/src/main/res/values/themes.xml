@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FragmentLogin" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/dark_background</item>
+        <item name="colorPrimary">@color/indigo_button</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <style name="CapsuleButton" parent="Widget.Material3.Button">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Capsule</item>
+        <item name="backgroundTint">@color/dashboard_button_bg</item>
+        <item name="android:textColor">@color/dashboard_button_text</item>
+    </style>
+
+    <style name="ShapeAppearance.Capsule" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">30dp</item>
+    </style>
+</resources>
